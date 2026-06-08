@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="231606e2c37732104b15f3ddd4013151" extends="sys_import_set_row" label="Client Onboarding Imports" max_length="40" name="x_1904646_client_0_client_onboarding_imports" type="collection">
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Additional Notes" label="Additional Notes" max_length="40" name="u_additional_notes" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Expected Outcomes" label="Expected Outcomes" max_length="40" name="u_expected_outcomes" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Role-Based Access Needed" label="Role-Based Access Needed" max_length="40" name="u_role_based_access_needed" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Time Zone" label="Time Zone" max_length="40" name="u_time_zone" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Known Risks" label="Known Risks" max_length="40" name="u_known_risks" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=SLA Expectations" label="SLA Expectations" max_length="40" name="u_sla_expectations" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Support Hours" label="Support Hours" max_length="40" name="u_support_hours" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Phone Number" label="Phone Number" max_length="40" name="u_phone_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Data Retention Requirement" label="Data Retention Requirement" max_length="40" name="u_data_retention_requirement" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Data Source System" label="Data Source System" max_length="40" name="u_data_source_system" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Client Email" label="Client Email" max_length="40" name="u_client_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Country of Operation" label="Country of Operation" max_length="40" name="u_country_of_operation" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Ticketing Tool Available" label="Ticketing Tool Available" max_length="40" name="u_ticketing_tool_available" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Priority" label="Priority" max_length="40" name="u_priority" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Secondary Contact Name" label="Secondary Contact Name" max_length="40" name="u_secondary_contact_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Systems to Integrate" label="Systems to Integrate" max_length="40" name="u_systems_to_integrate" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Data Migration Required" label="Data Migration Required" max_length="40" name="u_data_migration_required" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Problem Statement" label="Problem Statement" max_length="40" name="u_problem_statement" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Target Users" label="Target Users" max_length="40" name="u_target_users" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Required Services" label="Required Services" max_length="40" name="u_required_services" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Current Challenges" label="Current Challenges" max_length="40" name="u_current_challenges" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Industry Type" label="Industry Type" max_length="40" name="u_industry_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Deployment Type" label="Deployment Type" max_length="40" name="u_deployment_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Special Requirements" label="Special Requirements" max_length="40" name="u_special_requirements" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Contact Role" label="Contact Role" max_length="40" name="u_contact_role" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Integration Required" label="Integration Required" max_length="40" name="u_integration_required" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Preferred Communication Channel" label="Preferred Communication Channel" max_length="40" name="u_preferred_co_cation_channel" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Contact Number" label="Contact Number" max_length="40" name="u_contact_number" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Data Sensitivity Level" label="Data Sensitivity Level" max_length="40" name="u_data_sensitivity_level" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Onboarding Status" label="Onboarding Status" max_length="40" name="u_onboarding_status" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Escalation Contact" label="Escalation Contact" max_length="40" name="u_escalation_contact" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Budget Range" label="Budget Range" max_length="40" name="u_budget_range" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Integration Type" label="Integration Type" max_length="40" name="u_integration_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Project Type" label="Project Type" max_length="40" name="u_project_type" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=NDA Signed" label="NDA Signed" max_length="40" name="u_nda_signed" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Expected Go-Live Date" label="Expected Go-Live Date" max_length="40" name="u_expected_go_live_date" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Company Name" label="Company Name" max_length="40" name="u_company_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Constraints" label="Constraints" max_length="40" name="u_constraints" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Compliance Requirements" label="Compliance Requirements" max_length="40" name="u_compliance_requirements" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Headquarters Location" label="Headquarters Location" max_length="40" name="u_headquarters_location" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Company Size" label="Company Size" max_length="40" name="u_company_size" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Existing Systems" label="Existing Systems" max_length="40" name="u_existing_systems" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Reporting Frequency" label="Reporting Frequency" max_length="40" name="u_reporting_frequency" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Project Priority" label="Project Priority" max_length="40" name="u_project_priority" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Expected Start Date" label="Expected Start Date" max_length="40" name="u_expected_start_date" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Email Address" label="Email Address" max_length="40" name="u_email_address" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Third-Party Vendors" label="Third-Party Vendors" max_length="40" name="u_third_party_vendors" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Authentication Method" label="Authentication Method" max_length="40" name="u_authentication_method" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Key Deadlines" label="Key Deadlines" max_length="40" name="u_key_deadlines" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Delivery Model" label="Delivery Model" max_length="40" name="u_delivery_model" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Client Name" label="Client Name" max_length="40" name="u_client_name" type="string"/>
+        <element attributes="import_attribute_name=Number of Users" label="Number of Users" max_length="40" name="u_number_of_users" type="integer"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Project Name" label="Project Name" max_length="42" name="u_project_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Meeting Frequency" label="Meeting Frequency" max_length="40" name="u_meeting_frequency" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Primary Contact Name" label="Primary Contact Name" max_length="40" name="u_primary_contact_name" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Security Contact Email" label="Security Contact Email" max_length="40" name="u_security_contact_email" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Company Website" label="Company Website" max_length="40" name="u_company_website" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Preferred Communication Method" label="Preferred Communication Method" max_length="40" name="u_preferred_co_ication_method" type="string"/>
+        <element attributes="edge_encryption_enabled=true,import_attribute_name=Business Objective" label="Business Objective" max_length="40" name="u_business_objective" type="string"/>
+    </element>
+</database>

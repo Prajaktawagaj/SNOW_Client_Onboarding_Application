@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="onboarding_status" label="Onboarding Status" language="en" table="x_1904646_client_0_client_onboarding">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>onboarding_status</element>
+            <help/>
+            <hint/>
+            <label>Onboarding Status</label>
+            <language>en</language>
+            <name>x_1904646_client_0_client_onboarding</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-03-25 07:03:00</sys_created_on>
+            <sys_mod_count>5</sys_mod_count>
+            <sys_name>Onboarding Status</sys_name>
+            <sys_package display_value="Client Onboarding " source="x_1904646_client_0">3319a45ec37376104b15f3ddd40131b1</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Client Onboarding ">3319a45ec37376104b15f3ddd40131b1</sys_scope>
+            <sys_update_name>sys_documentation_x_1904646_client_0_client_onboarding_onboarding_status_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-04-02 09:25:06</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

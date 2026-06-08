@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_policy">
+    <sys_ui_policy action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <conditions table="x_1904646_client_0_client_onboarding">data_migration_required=true^EQ<item endquery="false" field="data_migration_required" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </conditions>
+        <description/>
+        <global>true</global>
+        <inherit>false</inherit>
+        <isolate_script>true</isolate_script>
+        <model_id/>
+        <model_table/>
+        <on_load>true</on_load>
+        <order>200</order>
+        <reverse_if_false>true</reverse_if_false>
+        <run_scripts>false</run_scripts>
+        <script_false><![CDATA[function onCondition() {
+
+}]]></script_false>
+        <script_true><![CDATA[function onCondition() {
+
+}]]></script_true>
+        <set_values/>
+        <short_description>to make fields visible if Data Migration Required field in checked.</short_description>
+        <sys_class_name>sys_ui_policy</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-03-25 10:12:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>5996addac37b76104b15f3ddd40131c9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>to make fields visible if Data Migration Required field in checked.</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Client Onboarding " source="x_1904646_client_0">3319a45ec37376104b15f3ddd40131b1</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Client Onboarding ">3319a45ec37376104b15f3ddd40131b1</sys_scope>
+        <sys_update_name>sys_ui_policy_5996addac37b76104b15f3ddd40131c9</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-03-25 10:12:02</sys_updated_on>
+        <table>x_1904646_client_0_client_onboarding</table>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_ui_policy>
+</record_update>

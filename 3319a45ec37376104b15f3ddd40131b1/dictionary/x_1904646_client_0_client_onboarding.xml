@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="24e9ec9ec37376104b15f3ddd4013169" label="client onboarding" max_length="40" name="x_1904646_client_0_client_onboarding" type="collection">
+        <element label="Ticketing Tool Available" max_length="40" name="ticketing_tool_available" type="boolean"/>
+        <element label="Upload Requirement Document" max_length="40" name="upload_requirement_document" type="file_attachment"/>
+        <element label="Expected Outcomes" max_length="40" name="expected_outcomes" type="string"/>
+        <element label="Additional Notes" max_length="40" name="additional_notes" type="string"/>
+        <element choice="1" label="Project Priority" max_length="40" name="project_priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="2" value="low"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="High" sequence="0" value="high"/>
+            </choice>
+        </element>
+        <element choice="1" label="Support Hours" max_length="40" name="support_hours" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="24 x 7" sequence="0" value="x_7"/>
+                <element inactive_on_update="false" label="Business Hours" sequence="1" value="business_hours"/>
+                <element inactive_on_update="false" label="24x7" sequence="0" value="24x7"/>
+                <element inactive_on_update="false" label="Custom" sequence="2" value="custom"/>
+            </choice>
+        </element>
+        <element label="Number of Users" max_length="40" name="number_of_users" type="integer"/>
+        <element choice="1" label="Authentication Method" max_length="40" name="authentication_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Local Authentication'" sequence="3" value="local_authentication"/>
+                <element inactive_on_update="false" label="LDAP" sequence="1" value="ldap"/>
+                <element inactive_on_update="false" label="OAuth" sequence="2" value="oauth"/>
+                <element inactive_on_update="false" label="SSO" sequence="0" value="sso"/>
+            </choice>
+        </element>
+        <element label="Expected Go-Live Date" max_length="40" name="expected_go_live_date" type="glide_date"/>
+        <element label="Known Risks" max_length="40" name="known_risks" type="string"/>
+        <element label="NDA Signed" max_length="40" name="nda_signed" type="boolean"/>
+        <element label="Data Retention Requirement" max_length="40" name="data_retention_requirement" type="string"/>
+        <element label="Systems to Integrate" max_length="40" name="systems_to_integrate" type="string"/>
+        <element label="Phone Number" max_length="40" name="phone_number" type="phone_number_e164"/>
+        <element label="Integration Required" max_length="40" name="integration_required" type="boolean"/>
+        <element label="Sales Person" max_length="32" name="sales_person" reference="sys_user" reference_qual="department=221db0edc611228401760aec06c9d929^company=3021f5a6c3b332104b15f3ddd4013146^EQ" reference_qual_condition="department=221db0edc611228401760aec06c9d929^company=3021f5a6c3b332104b15f3ddd4013146^EQ" type="reference"/>
+        <element label="Expected Start Date" max_length="40" name="expected_start_date" type="glide_date"/>
+        <element label="Client Name" max_length="40" name="client_name" type="string"/>
+        <element choice="1" label="Reporting Frequency" max_length="40" name="reporting_frequency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Monthly" sequence="1" value="monthly"/>
+                <element inactive_on_update="false" label="Weekly" sequence="0" value="weekly"/>
+                <element inactive_on_update="false" label="Quarterly" sequence="2" value="quarterly"/>
+            </choice>
+        </element>
+        <element label="Assigned Project Manager" max_length="32" name="assigned_project_manager" reference="sys_user" type="reference"/>
+        <element label="Headquarters Location" max_length="40" name="headquarters_location" type="string"/>
+        <element label="SLA Expectations" max_length="40" name="sla_expectations" type="string"/>
+        <element label="Business Objective" max_length="40" name="business_objective" type="string"/>
+        <element label="Upload Architecture Diagram" max_length="40" name="upload_architecture_diagram" type="file_attachment"/>
+        <element choice="1" label="Require Services" max_length="40" name="require_services" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Custom App" sequence="0" value="Custom App"/>
+                <element inactive_on_update="false" label="ITSM" sequence="0" value="itsm"/>
+                <element inactive_on_update="false" label="Custom Applicatioin" sequence="5" value="custom_applicatioin"/>
+                <element inactive_on_update="false" label="ITOM" sequence="3" value="itom"/>
+                <element inactive_on_update="false" label="HRSD" sequence="1" value="hrsd"/>
+                <element inactive_on_update="false" label="SecOps" sequence="4" value="secops"/>
+                <element inactive_on_update="false" label="CSM" sequence="2" value="csm"/>
+            </choice>
+        </element>
+        <element choice="1" label="Delivery Model" max_length="40" name="delivery_model" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Agile" sequence="0" value="agile"/>
+                <element inactive_on_update="false" label="Waterfall" sequence="1" value="waterfall"/>
+                <element inactive_on_update="false" label="Hybrid" sequence="2" value="hybrid"/>
+            </choice>
+        </element>
+        <element label="Ready for Approval" max_length="40" name="ready_for_approval" type="boolean"/>
+        <element label="Problem Statement" max_length="40" name="problem_statement" type="string"/>
+        <element label="Compliance Requirements" max_length="40" name="compliance_requirements" type="string"/>
+        <element label="Data Migration Required" max_length="40" name="data_migration_required" type="boolean"/>
+        <element label="Any Constraints" max_length="40" name="any_constraints" type="string"/>
+        <element label="Primary Contact Name" max_length="40" name="primary_contact_name" type="string"/>
+        <element choice="1" label="Project Type" max_length="40" name="project_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Migration" sequence="3" value="migration"/>
+                <element inactive_on_update="false" label="Support" sequence="1" value="support"/>
+                <element inactive_on_update="false" label="Implementation" sequence="0" value="implementation"/>
+                <element inactive_on_update="false" label="Enhancement" sequence="2" value="enhancement"/>
+            </choice>
+        </element>
+        <element label="Escalation Contact" max_length="40" name="escalation_contact" type="string"/>
+        <element label="Created Date" max_length="40" name="created_date" type="glide_date_time"/>
+        <element label="Project Name" max_length="40" name="project_name" type="string"/>
+        <element label="Onboarding Request ID" max_length="40" name="onboarding_request_id" type="string"/>
+        <element choice="1" label="Time Zone" max_length="40" name="time_zone" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="UTC" sequence="1" value="utc"/>
+                <element inactive_on_update="false" label="IST" sequence="0" value="ist"/>
+                <element inactive_on_update="false" label="GMT" sequence="5" value="gmt"/>
+                <element inactive_on_update="false" label="PST" sequence="3" value="pst"/>
+                <element inactive_on_update="false" label="CST" sequence="4" value="cst"/>
+                <element inactive_on_update="false" label="EST" sequence="2" value="est"/>
+            </choice>
+        </element>
+        <element label="Upload SOW" max_length="40" name="upload_sow" type="file_attachment"/>
+        <element label="Current Challenges" max_length="40" name="current_challenges" type="string"/>
+        <element choice="1" label="Deployment Type" max_length="40" name="deployment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="On-Premise" sequence="1" value="on_premise"/>
+                <element inactive_on_update="false" label="Cloud" sequence="0" value="cloud"/>
+                <element inactive_on_update="false" label="Hybrid" sequence="2" value="hybrid"/>
+            </choice>
+        </element>
+        <element choice="1" label="Preferred Comunication Channel" max_length="40" name="preferred_comunication_channel" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Slack" sequence="2" value="slack"/>
+                <element inactive_on_update="false" label="Microsoft Teams" sequence="1" value="microsoft_teams"/>
+                <element inactive_on_update="false" label="Email" sequence="0" value="email"/>
+                <element inactive_on_update="false" label="Phone" sequence="3" value="phone"/>
+            </choice>
+        </element>
+        <element label="Role-Based Access Needed" max_length="40" name="role_based_access_needed" type="boolean"/>
+        <element label="Security Contact Email" max_length="40" name="security_contact_email" type="string"/>
+        <element label="Contact Role" max_length="40" name="contact_role" type="string"/>
+        <element choice="1" label="Preferred Communication Method" max_length="40" name="preferred_communication_method" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Email" sequence="0" value="email"/>
+                <element inactive_on_update="false" label="Phone" sequence="3" value="phone"/>
+                <element inactive_on_update="false" label="Microsoft Teams" sequence="1" value="microsoft_teams"/>
+                <element inactive_on_update="false" label="Slack" sequence="2" value="slack"/>
+            </choice>
+        </element>
+        <element choice="1" label="Integration Type" max_length="40" name="integration_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="File Based (CSV/XML)" sequence="2" value="file_based_csv_xml"/>
+                <element inactive_on_update="false" label="Webhook" sequence="3" value="webhook"/>
+                <element inactive_on_update="false" label="SOAP API" sequence="1" value="soap_api"/>
+                <element inactive_on_update="false" label="REST API" sequence="0" value="rest_api"/>
+                <element inactive_on_update="false" label="File-Based" sequence="0" value="File-Based"/>
+            </choice>
+        </element>
+        <element label="Secondary Contact Name" max_length="40" name="secondary_contact_name" type="string"/>
+        <element choice="1" label="Onboarding Status" max_length="40" name="onboarding_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Rejected" sequence="7" value="Rejected"/>
+                <element inactive_on_update="false" label="In Progress" sequence="3" value="in_progress"/>
+                <element inactive_on_update="false" label="Awaiting Client Input" sequence="1" value="awaiting_client_input"/>
+                <element inactive_on_update="false" label="New" sequence="0" value="new"/>
+                <element inactive_on_update="false" label="Completed" sequence="5" value="completed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="6" value="cancelled"/>
+                <element inactive_on_update="false" label="On Hold" sequence="4" value="on_hold"/>
+                <element inactive_on_update="false" label="Submitted" sequence="2" value="submitted"/>
+            </choice>
+        </element>
+        <element choice="1" label="Company Size" max_length="40" name="company_size" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Large" sequence="2" value="large"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Small" sequence="0" value="small"/>
+                <element inactive_on_update="false" label="Small (1–50)" sequence="0" value="Small (1–50)"/>
+                <element inactive_on_update="false" label="Large (500 )" sequence="0" value="Large (500+)"/>
+                <element inactive_on_update="false" label="Medium (51–500)" sequence="0" value="Medium (51–500)"/>
+            </choice>
+        </element>
+        <element choice="1" label="Priority" max_length="40" name="priority" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="2" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="0" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element choice="1" label="Meeting Frequency" max_length="40" name="meeting_frequency" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Daily" sequence="0" value="daily"/>
+                <element inactive_on_update="false" label="Monthly" sequence="3" value="monthly"/>
+                <element inactive_on_update="false" label="Weekly" sequence="1" value="weekly"/>
+                <element inactive_on_update="false" label="Bi-weekly" sequence="2" value="bi_weekly"/>
+            </choice>
+        </element>
+        <element label="Requested By" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <element label="Contact Number" max_length="40" name="contact_number" type="phone_number_e164"/>
+        <element label="Existing Systems" max_length="40" name="existing_systems" type="string"/>
+        <element label="Any Special Requirements" max_length="40" name="any_special_requirements" type="string"/>
+        <element label="Target Users" max_length="40" name="target_users" type="string"/>
+        <element choice="1" label="Data Sensitivity Level" max_length="40" name="data_sensitivity_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="critical" sequence="3" value="critical"/>
+            </choice>
+        </element>
+        <element default="javascript:current.getTableName();" label="Class" max_length="80" name="sys_class_name" type="sys_class_name"/>
+        <element label="Email Address" max_length="40" name="email_address" type="string"/>
+        <element label="Third Party Vendors" max_length="40" name="third_party_vendors" type="string"/>
+        <element label="Data Source Systems" max_length="40" name="data_source_systems" type="string"/>
+        <element choice="1" label="Budget Range" max_length="40" name="budget_range" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="$50K–$100K" sequence="0" value="$50K–$100K"/>
+                <element inactive_on_update="false" label="$50K-$100K" sequence="2" value="50k_100k"/>
+                <element inactive_on_update="false" label="$10K–$50K" sequence="0" value="$10K–$50K"/>
+                <element inactive_on_update="false" label="&lt; $10K" sequence="0" value="&lt; $10K"/>
+                <element inactive_on_update="false" label="&gt; $100K" sequence="0" value="&gt; $100K"/>
+                <element inactive_on_update="false" label="&lt;$10K" sequence="0" value="10k"/>
+                <element inactive_on_update="false" label="&gt;$100K" sequence="3" value="100k"/>
+                <element inactive_on_update="false" label="$10K-$50K" sequence="1" value="10k_50k"/>
+            </choice>
+        </element>
+        <element label="Company Name" max_length="40" name="company_name" reference="x_1904646_client_0_client_staging" type="reference"/>
+        <element label="Key Deadlines" max_length="40" name="key_deadlines" type="glide_date"/>
+        <element label="Client Email" max_length="40" name="client_email" type="string"/>
+        <element choice="1" label="Industry Type" max_length="40" name="industry_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Manufacturing" sequence="4" value="manufacturing"/>
+                <element inactive_on_update="false" label="Healthcare" sequence="2" value="healthcare"/>
+                <element inactive_on_update="false" label="Telecom" sequence="6" value="telecom"/>
+                <element inactive_on_update="false" label="Other" sequence="8" value="other"/>
+                <element inactive_on_update="false" label="Finance" sequence="0" value="Finance"/>
+                <element inactive_on_update="false" label="Banking &amp; Finance" sequence="1" value="banking_finance"/>
+                <element inactive_on_update="false" label="Retail" sequence="3" value="retail"/>
+                <element inactive_on_update="false" label="Government" sequence="7" value="government"/>
+                <element inactive_on_update="false" label="Education" sequence="5" value="education"/>
+                <element inactive_on_update="false" label="IT" sequence="0" value="it"/>
+            </choice>
+        </element>
+        <element label="Approval Status" max_length="40" name="state" type="string"/>
+        <element label="Country of Operation" max_length="40" name="country_of_operation" type="string"/>
+        <element label="Company Website" max_length="1024" name="company_website" type="url"/>
+        <index name="index">
+            <element name="assigned_project_manager"/>
+        </index>
+        <index name="index2">
+            <element name="requested_by"/>
+        </index>
+        <index name="index3">
+            <element name="sales_person"/>
+        </index>
+        <index name="index4">
+            <element name="sys_class_name"/>
+        </index>
+    </element>
+</database>
